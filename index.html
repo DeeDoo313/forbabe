@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>ถึงคุณกายที่รัก😘</title>
+
+  <style>
+
+    body {
+
+      font-family: 'Arial', sans-serif;
+
+      background-color: #fff0f5;
+
+      text-align: center;
+
+      padding: 50px;
+
+    }
+
+    h1 {
+
+      color: #ff4d6d;
+
+    }
+
+    p {
+
+      font-size: 18px;
+
+      color: #555;
+
+    }
+
+    .button-container {
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+      gap: 10px;
+
+      margin-top: 20px;
+
+    }
+
+    button {
+
+      width: 250px;
+
+      padding: 10px 20px;
+
+      background-color: #ff66a3;
+
+      color: white;
+
+      border: none;
+
+      border-radius: 8px;
+
+      font-size: 16px;
+
+      cursor: pointer;
+
+    }
+
+    button:hover {
+
+      background-color: #ff3385;
+
+    }
+
+    .love-message {
+
+      margin-top: 30px;
+
+      font-size: 24px;
+
+      color: #e60073;
+
+      display: none;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <h1>ถึงคุณแฟนที่รักของเค้า</h1>
+
+  <p>เบบี๋รักเราไหมเอ๋ย</p>
+
+  <div class="button-container">
+
+    <button onclick="showLove()">รักค้าบบบรักสุดๆ</button>
+
+    <button onclick="showSurprise1()">รักไหมน้าาา</button>
+
+    <button onclick="showSurprise2()">รักมากค้าบบ ขอตังค์ 20</button>
+
+    <button onclick="showSurprise3()">แต่งครับ</button>
+
+  </div>
+
+  <div id="loveMessage" class="love-message">
+
+    งุ้ยยยย รักเหมือนกันค่ะเบบี๋💕
+
+  </div>
+
+  <div id="surprise1" class="love-message">
+
+    จะโป้งละน้าาาาา 🥺
+
+  </div>
+
+  <div id="surprise2" class="love-message">
+
+    แฮร่ รักเหมือนกันเเต่ตังค์หมดแล้วหุๆ 🤣💸
+
+  </div>
+
+  <div id="surprise3" class="love-message">
+
+    งุ้ยยยยยยเตงก็ หาสินสอดแป๊บ🤘😎🤘
+
+  </div>
+
+  <script>
+
+    function showLove() {
+
+      hideAll();
+
+      document.getElementById("loveMessage").style.display = "block";
+
+    }
+
+    function showSurprise1() {
+
+      hideAll();
+
+      document.getElementById("surprise1").style.display = "block";
+
+    }
+
+    function showSurprise2() {
+
+      hideAll();
+
+      document.getElementById("surprise2").style.display = "block";
+
+    }
+
+    function showSurprise3() {
+
+      hideAll();
+
+      document.getElementById("surprise3").style.display = "block";
+
+    }
+
+    function hideAll() {
+
+      document.getElementById("loveMessage").style.display = "none";
+
+      document.getElementById("surprise1").style.display = "none";
+
+      document.getElementById("surprise2").style.display = "none";
+
+      document.getElementById("surprise3").style.display = "none";
+
+    }
+
+  </script>
+
+</body>
+
+</html>
